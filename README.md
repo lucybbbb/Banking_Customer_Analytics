@@ -31,33 +31,42 @@ The goal of this project is to explore banking performance across branches, cust
 
 ---
 ## Project Structure
+````mermaid
+erDiagram
+    BANK_DATA ||--o{ CUSTOMER_DATA : "has"
+    CUSTOMER_DATA ||--o{ TRANSACTION_DATA : "makes"
 
-```text
-Banking_Customer_Analytics/
-│
-├── data/
-│   ├── bank_data.csv
-│   ├── customer_data.csv
-│   └── transaction_data.csv
-│
-├── python/
-│   └── data_inspection.ipynb
-│
-├── sql/
-│   └── SQL analysis scripts
-│
-├── powerbi/
-│   └── Banking_Customer_Analysis.pbix
-│
-├── reports/
-│   ├── Report_Generation_Log.xlsx
-│   └── Monthly PDF reports
-│
-├── docs/
-│   └── Dashboard screenshots
-│
-└── README.md
+    BANK_DATA {
+        int Branch_ID PK
+        string City
+        string Region
+        decimal Firm_Revenue
+        decimal Expenses
+        decimal Profit_Margin
+    }
+
+    CUSTOMER_DATA {
+        int Customer_ID PK
+        int Age
+        string Customer_Type
+        string City
+        string Region
+        string Bank_Name
+        int Branch_ID FK
+    }
+
+    TRANSACTION_DATA {
+        int Transaction_ID PK
+        int Customer_ID FK
+        string Account_Type
+        decimal Total_Balance
+        decimal Transaction_Amount
+        decimal Investment_Amount
+        string Investment_Type
+        date Transaction_Date
+    }
 ```
+
 
 ## Tools & Technologies
 
