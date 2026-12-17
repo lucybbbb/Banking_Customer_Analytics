@@ -18,6 +18,18 @@ The goal of this project is to explore banking performance across branches, cust
 - How many customers have no recorded transactions?
 - How do customer age groups relate to transaction and investment behaviour?
 
+---
+
+<hr>
+<table>
+  <tr>
+    <td><img width="550" height="300" alt="image" src="docs\pic1.jpg" /></td>
+    <td><img width="550" height="300" alt="image" src="docs\pic2.jpg"/></td>
+  </tr>
+ 
+</table>
+
+---
 ## Project Structure
 
 ```text
