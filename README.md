@@ -31,7 +31,7 @@ The goal of this project is to explore banking performance across branches, cust
 
 ---
 ## Project Structure
-````mermaid
+```mermaid
 erDiagram
     BANK_DATA ||--o{ CUSTOMER_DATA : "has"
     CUSTOMER_DATA ||--o{ TRANSACTION_DATA : "makes"
