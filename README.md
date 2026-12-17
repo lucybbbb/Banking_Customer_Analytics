@@ -23,8 +23,8 @@ The goal of this project is to explore banking performance across branches, cust
 <hr>
 <table>
   <tr>
-    <td><img width="550" height="300" alt="image" src="docs\pic1.jpg" /></td>
-    <td><img width="550" height="300" alt="image" src="docs\pic2.jpg"/></td>
+    <td><img width="550" height="300" alt="image" src="final_report\pic1.jpg" /></td>
+    <td><img width="550" height="300" alt="image" src="final_report\pic2.jpg"/></td>
   </tr>
  
 </table>
