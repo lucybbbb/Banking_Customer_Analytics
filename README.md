@@ -151,7 +151,7 @@ The dashboard is designed to provide an overview of banking performance, custome
 
 ### Dashboard Overview
 
-[Insert dashboard screenshot here]
+
 
 ### Branch Financial Performance
 
@@ -190,11 +190,18 @@ A desktop automation workflow was developed using Microsoft Power Automate Deskt
 The workflow uses locally stored files and is currently launched manually through Power Automate Desktop.
 
 ### Workflow
-
-[Insert Power Automate Desktop workflow screenshot here]
-
-The automation demonstrates how desktop automation can reduce repetitive reporting tasks and support consistent document management.
-
+```mermaid
+flowchart TD
+    A([Start]) --> B["Launch Power BI Desktop"]
+    B --> C["Open Banking Analysis Report"]
+    C --> D["Export Report to PDF"]
+    D --> E["Save PDF in Reports Folder"]
+    E --> F{"Does PDF Exist?"}
+    F -->|Yes| G["Record Successful Status in Excel"]
+    F -->|No| H["Record Failed Status in Excel"]
+    G --> I([End])
+    H --> I
+```
 ## Key Findings
 
 The initial data inspection identified several data quality and customer activity observations:
@@ -221,6 +228,7 @@ The project follows a structured analytical process:
 7. Automated monthly report generation using Power Automate Desktop.
 
 # 
+```mermaid
 flowchart TD
     A["Source Banking Dataset"] --> B["Python: Data Inspection"]
     B --> C["Data Quality Assessment"]
@@ -229,7 +237,7 @@ flowchart TD
     E --> F["DAX Measures and Visualisations"]
     F --> G["Interactive Banking Dashboard"]
     G --> H["Business Insights and Reporting"]
-
+```
 ## Files Included
 
 ### SQL
