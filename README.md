@@ -280,9 +280,9 @@ The Power BI report contains visualisations covering branch performance, custome
 
 The `reports/` folder contains generated PDF reports and the Excel reporting log used by the Power Automate Desktop workflow.
 
-### Docs
+### Final report
 
-The `docs/` folder can contain dashboard screenshots and supporting project documentation.
+The `final_report/` folder can contain dashboard screenshots and supporting project documentation.
 
 ## Conclusion
 
